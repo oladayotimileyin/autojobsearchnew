@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-mist text-ink antialiased; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; letter-spacing: -0.005em; }
+:focus-visible { outline: 2px solid #0E7C66; outline-offset: 2px; }
+.btn { @apply inline-flex items-center justify-center rounded-md border border-line bg-white px-3 py-1.5 text-sm font-medium hover:bg-mist disabled:opacity-50; }
+.btn-pine { @apply border-pine bg-pine text-white hover:bg-[#0b6553]; }
+.field { @apply w-full rounded-md border border-line bg-white px-3 py-2 text-sm; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
